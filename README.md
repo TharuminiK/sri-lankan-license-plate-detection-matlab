@@ -15,22 +15,24 @@ Based on the progressive stages in the project pipeline (`pipe line.txt`, `main.
 
 ## Repository Structure
 
-'''text
+## Repository Structure
+
+```text
 .
 ├── README.md
-├── main.m                     # Multi-morphology candidate evaluation & bounding-box refinement
-├── img2correcting.m           # Aspect-ratio group filtering & weighted blob scoring
-├── pipe line.txt              # High-level pipeline stages reference
-└── experiments/               # Standalone exploration & parameter-tuning scripts
-    ├── filtering.m            # Comparison of CLAHE, histogram equalization, Gaussian, median, top-hat & black-hat
-    ├── comparing.m            # Side-by-side comparison of Black-hat alone vs. CLAHE + Black-hat
-    ├── Threshold.m            # Comparison of Otsu, adaptive, and manual thresholding
-    ├── Morphology_dialation.m # Dilation structuring element sweep
-    ├── Morphology_closing.m   # Closing structuring element comparison (e.g., [2 5] chosen)
-    ├── Morphology_MinObjSize.m# Minimum blob area (bwareaopen) comparison (e.g., 500 chosen)
-    ├── region_properties.m    # Connected component bounding-box & property inspection
-    └── DatasCharacteristics.m # Batch dataset statistics & top-blob inspection
-'''[cite: 31, 32, 36, 38, 40, 42, 43, 44, 46, 47, 48, 50]
+├── main.m                      # Multi-morphology candidate evaluation & bounding-box refinement
+├── img2correcting.m            # Aspect-ratio group filtering & weighted blob scoring
+├── pipe line.txt               # High-level pipeline stages reference
+└── experiments/                # Standalone exploration & parameter-tuning scripts
+    ├── filtering.m             # Comparison of CLAHE, histogram equalization, Gaussian, median, top-hat & black-hat
+    ├── comparing.m             # Side-by-side comparison of Black-hat alone vs. CLAHE + Black-hat
+    ├── Threshold.m             # Comparison of Otsu, adaptive, and manual thresholding
+    ├── Morphology_dialation.m  # Dilation structuring element sweep
+    ├── Morphology_closing.m    # Closing structuring element comparison (e.g., [2 5] chosen)
+    ├── Morphology_MinObjSize.m # Minimum blob area (bwareaopen) comparison (e.g., 500 chosen)
+    ├── region_properties.m     # Connected component bounding-box & property inspection
+    └── DatasCharacteristics.m  # Batch dataset statistics & top-blob inspection
+```
 
 ## Requirements & How to Run
 
