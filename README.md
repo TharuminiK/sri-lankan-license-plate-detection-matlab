@@ -15,7 +15,7 @@ Based on the progressive stages in the project pipeline (`pipe line.txt`, `main.
 
 ## Repository Structure
 
-```text
+'''text
 .
 ├── README.md
 ├── main.m                     # Multi-morphology candidate evaluation & bounding-box refinement
@@ -30,7 +30,7 @@ Based on the progressive stages in the project pipeline (`pipe line.txt`, `main.
     ├── Morphology_MinObjSize.m# Minimum blob area (bwareaopen) comparison (e.g., 500 chosen)
     ├── region_properties.m    # Connected component bounding-box & property inspection
     └── DatasCharacteristics.m # Batch dataset statistics & top-blob inspection
-```[cite: 31, 32, 36, 38, 40, 42, 43, 44, 46, 47, 48, 50]
+'''[cite: 31, 32, 36, 38, 40, 42, 43, 44, 46, 47, 48, 50]
 
 ## Requirements & How to Run
 
