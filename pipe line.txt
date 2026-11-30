@@ -1,0 +1,24 @@
+Original Image
+      ↓
+Grayscale
+      ↓
+Gaussian Blur
+      ↓
+Canny Edge Detection
+      ↓
+Morphological Closing
+      ↓
+Remove Small Objects
+      ↓
+Connected Components
+      ↓
+Region Properties
+      ↓
+Filter by:
+    - Area
+    - Aspect Ratio
+    - Rectangularity
+      ↓
+Draw Bounding Box
+      ↓
+Crop Plate
